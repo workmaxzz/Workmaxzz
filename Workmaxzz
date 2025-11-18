@@ -1,0 +1,224 @@
+import React from "react";
+
+// Workmaxzz AI Systems - Single-file React component (Tailwind CSS)
+// Usage: paste into a React app that already uses Tailwind CSS
+// Default export: WorkmaxzzWebsite
+
+export default function WorkmaxzzWebsite() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-900 antialiased">
+      {/* Page wrapper */}
+      <header className="bg-white border-b">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="flex items-center justify-between h-16">
+            <div className="flex items-center gap-4">
+              <div className="rounded-md bg-indigo-600 px-3 py-1 text-white text-sm font-semibold">Workmaxzz</div>
+              <div className="text-sm font-medium">AI Systems</div>
+            </div>
+            <nav className="hidden md:flex items-center gap-6 text-sm">
+              <a href="#how" className="hover:underline">How it works</a>
+              <a href="#pricing" className="hover:underline">Pricing</a>
+              <a href="#faq" className="hover:underline">FAQ</a>
+              <a href="#contact" className="px-4 py-2 bg-indigo-600 text-white rounded-md shadow-sm hover:opacity-95">Book a 10-Minute Demo</a>
+            </nav>
+            <div className="md:hidden">
+              <button className="px-3 py-2 rounded-md border">Menu</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <main>
+        <section className="bg-gradient-to-r from-white via-gray-50 to-white">
+          <div className="max-w-7xl mx-auto px-6 lg:px-8 pt-16 pb-12">
+            <div className="grid md:grid-cols-2 gap-10 items-center">
+              <div>
+                <h1 className="text-4xl sm:text-5xl font-extrabold leading-tight">Never Miss a Job Again.</h1>
+                <p className="mt-6 text-lg text-gray-700">Workmaxzz AI Systems installs 24/7 AI receptionists that answer calls, book appointments, and follow up automatically for contractors across the U.S. and Europe.</p>
+
+                <div className="mt-8 flex gap-3">
+                  <a href="#contact" className="inline-flex items-center justify-center px-6 py-3 rounded-md bg-indigo-600 text-white font-semibold shadow">Book a 10‑Minute Demo</a>
+                  <a href="#how" className="inline-flex items-center justify-center px-6 py-3 rounded-md border border-gray-200">How it works</a>
+                </div>
+
+                <ul className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-gray-700">
+                  <li>• 24/7 call handling</li>
+                  <li>• Calendar bookings</li>
+                  <li>• Automated follow-ups</li>
+                  <li>• Missed-call recovery</li>
+                </ul>
+
+                <div className="mt-8 text-sm text-gray-500">Typical client outcomes: <strong>+3–5 jobs/month</strong> · <strong>$4K–$10K</strong> added revenue · <strong>10–15 hours/week</strong> saved</div>
+              </div>
+
+              <div className="bg-white rounded-xl shadow p-6 border">
+                <div className="text-sm text-gray-500">Quick ROI estimate</div>
+                <div className="mt-4 grid grid-cols-2 gap-3">
+                  <div className="bg-gray-100 p-4 rounded">
+                    <div className="text-xs text-gray-500">Avg job value</div>
+                    <div className="mt-2 text-lg font-semibold">$2,000</div>
+                  </div>
+                  <div className="bg-gray-100 p-4 rounded">
+                    <div className="text-xs text-gray-500">Extra jobs/mo</div>
+                    <div className="mt-2 text-lg font-semibold">3</div>
+                  </div>
+                </div>
+                <div className="mt-4 p-4 bg-indigo-50 rounded">
+                  <div className="text-xs text-gray-600">Estimated additional revenue</div>
+                  <div className="mt-1 text-2xl font-bold">$6,000 / month</div>
+                </div>
+                <div className="mt-4 text-sm text-gray-600">Setup: <strong>$3,500 (US)</strong> • Monthly: <strong>$1,500 (US)</strong></div>
+
+                <form className="mt-6 space-y-3" onSubmit={(e)=>e.preventDefault()}>
+                  <input aria-label="name" placeholder="Business name" className="w-full px-3 py-2 border rounded" />
+                  <input aria-label="phone" placeholder="Phone number" className="w-full px-3 py-2 border rounded" />
+                  <div className="flex gap-3">
+                    <input aria-label="email" placeholder="Email" className="flex-1 px-3 py-2 border rounded" />
+                    <button className="px-4 py-2 bg-indigo-600 text-white rounded">Request Demo</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* How it works */}
+        <section id="how" className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+          <h2 className="text-2xl font-bold">How it works</h2>
+          <div className="mt-6 grid md:grid-cols-3 gap-6">
+            <div className="p-6 bg-white rounded-lg shadow">
+              <div className="text-sm text-indigo-600 font-semibold">Step 1 — Discovery</div>
+              <p className="mt-3 text-sm text-gray-700">10–15 minute call to confirm pain points and average job value.</p>
+            </div>
+            <div className="p-6 bg-white rounded-lg shadow">
+              <div className="text-sm text-indigo-600 font-semibold">Step 2 — Audit & Blueprint</div>
+              <p className="mt-3 text-sm text-gray-700">48–72 hour audit with a simple automation blueprint showing ROI.</p>
+            </div>
+            <div className="p-6 bg-white rounded-lg shadow">
+              <div className="text-sm text-indigo-600 font-semibold">Step 3 — Build & Launch</div>
+              <p className="mt-3 text-sm text-gray-700">We configure the AI agent, calendar, and CRM, test with live calls, and go live with hypercare.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* Features / Benefits */}
+        <section className="bg-gray-50 py-12">
+          <div className="max-w-7xl mx-auto px-6 lg:px-8">
+            <h3 className="text-xl font-bold">What the system does</h3>
+            <div className="mt-6 grid md:grid-cols-3 gap-6">
+              <Feature title="24/7 Call Handling" text="Answers calls, handles FAQs, and books appointments while your crew is on site." />
+              <Feature title="Smart Scheduling" text="Books into your calendar, prevents double-booking, and suggests optimal time slots." />
+              <Feature title="Missed-Call Recovery" text="Automated follow-up for missed calls so no lead falls through the cracks." />
+            </div>
+
+            <div className="mt-8 grid md:grid-cols-3 gap-6">
+              <Feature title="Lead Qualification" text="Asks qualifying questions and routes high-value leads to your queue." />
+              <Feature title="Automated Estimates" text="Send templated estimates automatically after qualifying the lead." />
+              <Feature title="Reporting Dashboard" text="Track calls handled, bookings created, and revenue impact." />
+            </div>
+          </div>
+        </section>
+
+        {/* Pricing */}
+        <section id="pricing" className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+          <h3 className="text-2xl font-bold">Pricing</h3>
+          <div className="mt-6 grid md:grid-cols-2 gap-6">
+            <div className="p-6 bg-white rounded-lg shadow">
+              <div className="text-sm text-gray-600">United States</div>
+              <div className="mt-4 text-3xl font-bold">Setup $3,500</div>
+              <div className="text-lg mt-2">Monthly $1,500</div>
+              <ul className="mt-4 text-sm text-gray-700 space-y-2">
+                <li>• 24/7 AI phone agent</li>
+                <li>• Calendar + CRM integration</li>
+                <li>• Missed-call recovery</li>
+                <li>• Monthly optimizations</li>
+              </ul>
+              <div className="mt-6">
+                <a href="#contact" className="px-4 py-2 bg-indigo-600 text-white rounded">Get Started</a>
+              </div>
+            </div>
+
+            <div className="p-6 bg-white rounded-lg shadow">
+              <div className="text-sm text-gray-600">Europe</div>
+              <div className="mt-4 text-3xl font-bold">Setup €2,500</div>
+              <div className="text-lg mt-2">Monthly €900</div>
+              <ul className="mt-4 text-sm text-gray-700 space-y-2">
+                <li>• 24/7 AI phone agent</li>
+                <li>• Calendar + CRM integration</li>
+                <li>• Missed-call recovery</li>
+                <li>• Monthly optimizations</li>
+              </ul>
+              <div className="mt-6">
+                <a href="#contact" className="px-4 py-2 bg-indigo-600 text-white rounded">Get Started</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Contact / CTA */}
+        <section id="contact" className="bg-white py-12">
+          <div className="max-w-4xl mx-auto px-6 lg:px-8">
+            <h3 className="text-2xl font-bold">Schedule a 10‑minute demo</h3>
+            <p className="mt-2 text-sm text-gray-600">We’ll show a short demo and a customized ROI estimate for your business.</p>
+            <form className="mt-6 grid grid-cols-1 gap-3" onSubmit={(e)=>e.preventDefault()}>
+              <input placeholder="Business name" className="px-3 py-2 border rounded" />
+              <input placeholder="Contact name" className="px-3 py-2 border rounded" />
+              <input placeholder="Phone number" className="px-3 py-2 border rounded" />
+              <input placeholder="Email address" className="px-3 py-2 border rounded" />
+              <div className="flex gap-3">
+                <input placeholder="Average job value (optional)" className="px-3 py-2 border rounded flex-1" />
+                <input placeholder="City / Region" className="px-3 py-2 border rounded w-48" />
+              </div>
+              <div className="flex gap-3 mt-3">
+                <button className="px-4 py-2 bg-indigo-600 text-white rounded">Request Demo</button>
+                <a href="#pricing" className="px-4 py-2 border rounded">See pricing</a>
+              </div>
+            </form>
+
+            <div className="mt-6 text-sm text-gray-500">Or email: <a href="mailto:hello@workmaxzz.ai" className="underline">hello@workmaxzz.ai</a></div>
+          </div>
+        </section>
+
+        {/* FAQ & Footer */}
+        <section id="faq" className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+          <h3 className="text-xl font-bold">Frequently asked questions</h3>
+          <div className="mt-6 grid md:grid-cols-2 gap-6">
+            <FAQQ question="How long does setup take?" answer="Typical setup and testing: 3–7 business days after access is provided." />
+            <FAQQ question="What is included in monthly support?" answer="Monitoring, script updates, missed-call follow-up, and monthly reporting." />
+            <FAQQ question="Can I cancel anytime?" answer="Yes — month-to-month with 30 days' notice." />
+            <FAQQ question="Do you support multiple countries?" answer="Yes — we support clients across the U.S. and Europe. Multi-language available as an upsell." />
+          </div>
+        </section>
+
+        <footer className="bg-gray-900 text-white py-8">
+          <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+              <div className="font-semibold">Workmaxzz AI Systems</div>
+              <div className="text-sm text-gray-300">AI Infrastructure for Contractors — Never Miss a Job Again.</div>
+            </div>
+            <div className="text-sm text-gray-400">© {new Date().getFullYear()} Workmaxzz AI Systems. All rights reserved.</div>
+          </div>
+        </footer>
+      </main>
+    </div>
+  );
+}
+
+function Feature({title, text}){
+  return (
+    <div className="p-4 bg-white rounded-lg shadow-sm">
+      <h4 className="font-semibold">{title}</h4>
+      <p className="mt-2 text-sm text-gray-600">{text}</p>
+    </div>
+  );
+}
+
+function FAQQ({question, answer}){
+  return (
+    <div className="p-4 bg-white rounded-lg shadow-sm">
+      <div className="font-semibold">{question}</div>
+      <p className="mt-2 text-sm text-gray-600">{answer}</p>
+    </div>
+  );
+}
